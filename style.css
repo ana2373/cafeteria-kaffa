@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #6f4e37be;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("https://wallpapers.com/images/hd/coffee-cup-and-coffee-beans-1n921a2961msxm9p.jpg");
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  background: #34620b94;
+  border-radius: 15px;
+  padding: 40px 50px;
+  width: 350px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.login-box h1 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.login-box h2 {
+  color: white;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: rgb(198, 195, 195);
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #D2B48C;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #6F4E37;
+  box-shadow: 0 0 5px #6F4E37;
+}
+
+.btn {
+  background-color: #805d43c1;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #8f5637;
+}
+
+.registro {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.registro a {
+  color: #fdfcfb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.registro a:hover {
+  text-decoration: underline;
+}
+.imagen{
+    margin-bottom: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}

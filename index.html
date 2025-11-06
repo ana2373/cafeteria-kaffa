@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAFFA - Café Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <img  class="logo" src="/imagenes/WhatsApp Image 2025-10-28 at 20.04.12.jpeg" alt="logo" >
+        <nav>
+            <ul>
+                <li class="active"><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="sobrenosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+        <div class="nav-buttons">
+            <a href="registro.html" class="btn-registro">Regístrese ahora</a>
+            <a href="login.html" class="btn-login">Iniciar sesión</a>
+        </div>
+    </header>
+    <section class="banner">
+        <div class="banner-overlay"></div>
+        <div class="banner-text">
+            <h1>El Arte del Buen Café</h1>
+            <p>Café artesanal con aroma y tradición</p>
+            <button class="btn" onclick="goToMenu()">Comprar Ahora</button>
+        </div>
+    </section>
+    <section class="productos">
+        <h2>Recomendados</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="preferidos">
+                    <img src="https://thuytinhgiare.com/wp-content/uploads/2023/07/c8a2093d3de296cabd281a795ef6f657-247x296.jpg" alt="Capuchino">
+                
+                <div class="c">
+                    <h3>Capuchino</h3>
+                    <p>Aromático y cremoso</p>
+                    <button class="btn" onclick="goToLogin( )">Comprar</button>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="card">
+                <div class="preferidos">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.6GfN28z8uDYw1gn5KIUr0wHaHa?w=1400&h=1400&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Latte">
+                
+                <div class="c">
+                <h3>Latte</h3>
+                <p>Suave con leche espumosa</p>
+                <button class="btn" onclick="goToLogin()">Comprar</button>
+                </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="preferidos">
+                    <img class="preferidos" src="https://tse4.mm.bing.net/th/id/OIP.S5L1cSLKqtmvlxk5bEyx9wHaHN?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mocha">
+                
+                <div class="c">
+                    <h3>Mocha</h3>
+                <p>Chocolate y espresso</p>
+                <button class="btn" onclick="goToLogin()">Comprar</button>
+                </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <img src="https://torontoforyou.com/wp-content/uploads/2024/08/cafes-cover-1920x1296.jpg">
+        <div>
+            <h2>Sobre Nosotros</h2>
+            <p>En KAFFA nos apasiona el café artesanal. Seleccionamos granos de calidad premium y los transformamos en experiencias inolvidables para tus sentidos.</p>
+        </div>
+    </section>
+    <footer>
+        <p>KAFFA © 2025 - vive la experiencia KAFFA</p>
+    </footer>
+
+<script>
+function goToLogin() {
+    window.location.href = "login.html";
+}
+
+function goToMenu() {
+    window.location.href = "menu.html";
+}
+</script>
+
+</body>
+</html>

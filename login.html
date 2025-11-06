@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kaffa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <div class="container">
+        <div class="login-box">
+            <img class="imagen" src="imagenes/WhatsApp Image 2025-10-28 at 20.04.12.jpeg" alt="logo" height="70" width="70">
+            <h2 style="color: rgba(11, 11, 11, 0.794);">Inicia Sesión</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="usuario" style="color: rgba(11, 11, 11, 0.794);">Usuario</label>
+                    <input type="text" id="usuario" name="usuario" placeholder="Tu nombre de usuario" required>
+                </div>
+                <div class="input-group">
+                    <label for="password" style="color: rgba(11, 11, 11, 0.794);">Contraseña</label>
+                    <input type="password" id="password" name="password" placeholder="********" required>
+                </div>
+                <button type="submit" class="btn">Ingresar</button>
+            </form>
+            <p class="registro" style="color: rgba(11, 11, 11, 0.794);">¿No tienes cuenta? <a href="registro.html" style="color: rgb(10, 124, 25);">Regístrate aquí</a></p>
+            <a href="#">¿Olvidaste tu contraseña?</a>
+        </div>
+    </div>
+
+    <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+        event.preventDefault(); 
+
+        const usuario = document.getElementById("usuario").value.trim();
+        const password = document.getElementById("password").value.trim();
+        const ADMIN_USER = "admin";
+        const ADMIN_PASS = "admin123";
+
+        if (usuario === ADMIN_USER && password === ADMIN_PASS) {
+            alert("✅ Bienvenido administrador ☕");
+            localStorage.setItem("kaffaAdmin", "true");
+            window.location.href = "dashboard.html"; 
+        } else {
+            alert("❌ Usuario o contraseña incorrectos");
+        }
+    });
+    </script>
+</body>
+</html>

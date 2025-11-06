@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kaffa</title>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
-<body>
+<body class="login-page">
     <div class="container">
         <div class="login-box">
-            <h1> <h1><img class="imagen" src="imagenes/WhatsApp Image 2025-10-28 at 20.04.12.jpeg" alt="logo" height="70" width="70"></h1></h1>
+            <img class="imagen" src="imagenes/WhatsApp Image 2025-10-28 at 20.04.12.jpeg" alt="logo" height="70" width="70">
             <h2>Inicia Sesión</h2>
-            <form action="#" method="post">
+            <form id="loginForm">
                 <div class="input-group">
                     <label for="usuario">Usuario</label>
                     <input type="text" id="usuario" name="usuario" placeholder="Tu nombre de usuario" required>
@@ -25,5 +25,24 @@
             <p class="registro">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
         </div>
     </div>
+
+    <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+        event.preventDefault(); 
+
+        const usuario = document.getElementById("usuario").value.trim();
+        const password = document.getElementById("password").value.trim();
+        const ADMIN_USER = "admin";
+        const ADMIN_PASS = "admin123";
+
+        if (usuario === ADMIN_USER && password === ADMIN_PASS) {
+            alert("✅ Bienvenido administrador ☕");
+            localStorage.setItem("kaffaAdmin", "true");
+            window.location.href = "dashboard.html"; 
+        } else {
+            alert("❌ Usuario o contraseña incorrectos");
+        }
+    });
+    </script>
 </body>
 </html>

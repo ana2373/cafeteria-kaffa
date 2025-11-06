@@ -1,10 +1,467 @@
+/* --- Reset + General --- */
 * {
-  margin: 0;
-  padding: 0;
+  margin: 0; padding: 0;
   box-sizing: border-box;
 }
 
 body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4eee2;
+  color: #3a2e1b;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background: #1c1c1c;
+  color: white;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #d6c2a1;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #f4f4f4;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.active a {
+  color: #8db596;
+}
+
+/* --- BANNER --- */
+.banner {
+  position: relative;
+  height: 430px;
+  background: url("https://wallpapers.com/images/hd/coffee-cup-and-coffee-beans-1n921a2961msxm9p.jpg") center/cover;
+}
+
+.banner-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  height: 100%; width: 100%;
+  position: absolute;
+}
+
+.banner-text {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.banner-text h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+  text-shadow: 3px 3px 6px #000;
+}
+
+/* --- BOTONES (De login + general) --- */
+.btn {
+  background-color: #805d43c1;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: .3s;
+}
+
+.btn:hover {
+  background-color: #8f5637;
+}
+
+/* --- PRODUCTOS --- */
+.productos {
+  padding: 50px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  width: 260px;
+  background: #34620b94;
+  border-radius: 15px;
+  padding: 16px;
+  color: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* --- SOBRE NOSOTROS --- */
+.about {
+  display: flex;
+  padding: 50px;
+  gap: 30px;
+  background: #6f4e378f;
+  color: white;
+}
+
+.about img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #1c1c1c;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 50px;
+}
+.categoria {
+  color: #3a2e1b;
+  font-weight: 600;
+  margin-top: 35px;
+  margin-bottom: 10px;
+}
+.eventos h2 {
+  text-align: center;
+  color: #3a2e1b;
+  margin-bottom: 20px;
+}
+
+.event-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  margin: 20px auto;
+  width: 85%;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  gap: 20px;
+}
+
+.event-card img {
+  width: 220px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.evento-info h3 {
+  color: #3a2e1b;
+  margin-bottom: 5px;
+}
+
+@media(max-width: 768px) {
+  .event-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .event-card img {
+    width: 100%;
+    height: 180px;
+  }
+}
+/* ----------------- Sobre Nosotros (añadir al final de style.css) ----------------- */
+
+/* Banner pequeño (varía del banner principal) */
+.small-banner {
+  height: 320px;
+  background-position: center;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=6a2a4a4a4f9d9d9e");
+  position: relative;
+}
+.small-banner .banner-overlay {
+  background: rgba(55, 35, 18, 0.45);
+}
+
+/* History & Values */
+.history {
+  padding: 50px 20px;
+  background: linear-gradient(180deg, #f4eee2 0%, rgba(111,78,55,0.06) 100%);
+  color: #3a2e1b;
+}
+.history-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 30px;
+  align-items: start;
+}
+.history-text h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.history-text p {
+  line-height: 1.6;
+  margin-bottom: 12px;
+  color: #3a2e1b;
+}
+.values {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.value-card {
+  background: rgba(52,98,11,0.12);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.value-card h4 {
+  margin-bottom: 8px;
+  color: #3a2e1b;
+}
+
+/* Gallery */
+.gallery {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff;
+}
+.gallery h2 {
+  color: #3a2e1b;
+  margin-bottom: 6px;
+}
+.gallery-intro {
+  color: #6b5846;
+  margin-bottom: 18px;
+}
+.gallery-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.gallery-item {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.gallery-item img {
+  width: 100%;
+  display: block;
+  height: 220px;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Team */
+.team {
+  padding: 50px 20px;
+  background: linear-gradient(180deg, rgba(111,78,55,0.08) 0%, #f4eee2 100%);
+  text-align: center;
+}
+.team h2 {
+  color: #3a2e1b;
+  margin-bottom: 6px;
+}
+.team-intro {
+  color: #6b5846;
+  margin-bottom: 18px;
+}
+.team-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.team-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.08);
+}
+.team-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.team-card h4 {
+  margin-bottom: 6px;
+  color: #3a2e1b;
+}
+.team-card p {
+  color: #6b5846;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .history-inner {
+    grid-template-columns: 1fr;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .banner-text h1 { font-size: 28px; }
+  .gallery-item img { height: 160px; }
+  .team-card img { height: 150px; }
+  .gallery-grid, .team-grid { grid-template-columns: 1fr; }
+  .cards { flex-direction: column; }
+  .card { width: 100%; max-width: 420px; margin: 0 auto; }
+}
+/* ---------------- Contactos ---------------- */
+.contact-section {
+  background: #f4eee2;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contact-section h2 {
+  color: #3a2e1b;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #6b5846;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.contact-card {
+  background: #fff;
+  width: 260px;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h4 {
+  margin-bottom: 6px;
+  color: #3a2e1b;
+}
+
+.map-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.map-img {
+  width: 85%;
+  max-width: 900px;
+  border-radius: 16px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.18);
+}
+
+.social-section h3 {
+  color: #3a2e1b;
+  margin-bottom: 12px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.social-links a {
+  background: rgba(52,98,11,0.3);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.social-links a:hover {
+  background: #8f5637;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+  }
+  .map-img {
+    width: 95%;
+  }
+}
+.nav-buttons {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-registro,
+.btn-login {
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Botón oscuro (Registrarse) */
+.btn-registro {
+    background-color: #000;
+    color: #fff;
+}
+
+.btn-registro:hover {
+    opacity: 0.8;
+}
+
+/* Botón borde negro (Iniciar sesión) */
+.btn-login {
+    border: 2px solid #000;
+    color: #000;
+}
+
+.btn-login:hover {
+    background-color: #000;
+    color: #fff;
+}
+/* ----------------------------------------- */
+/* ✅ Estilos exclusivos para LOGIN/REGISTRO */
+/* ----------------------------------------- */
+
+.login-page {
   font-family: 'Poppins', sans-serif;
   background: #6f4e37be;
   height: 100vh;
@@ -12,15 +469,16 @@ body {
   align-items: center;
   justify-content: center;
   background-image: url("https://wallpapers.com/images/hd/coffee-cup-and-coffee-beans-1n921a2961msxm9p.jpg");
+  background-size: cover;
 }
 
-.container {
+.login-page .container {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.login-box {
+.login-page .login-box {
   background: #34620b94;
   border-radius: 15px;
   padding: 40px 50px;
@@ -29,31 +487,31 @@ body {
   text-align: center;
 }
 
-.login-box h1 {
+.login-page .login-box h1 {
   color: white;
   font-size: 2rem;
   margin-bottom: 10px;
 }
 
-.login-box h2 {
+.login-page .login-box h2 {
   color: white;
   font-weight: 500;
   margin-bottom: 25px;
 }
 
-.input-group {
+.login-page .input-group {
   text-align: left;
   margin-bottom: 20px;
 }
 
-.input-group label {
+.login-page .input-group label {
   display: block;
   font-size: 0.9rem;
   color: rgb(198, 195, 195);
   margin-bottom: 5px;
 }
 
-.input-group input {
+.login-page .input-group input {
   width: 100%;
   padding: 10px;
   border: 2px solid #D2B48C;
@@ -63,14 +521,14 @@ body {
   transition: 0.3s;
 }
 
-.input-group input:focus {
+.login-page .input-group input:focus {
   border-color: #6F4E37;
   box-shadow: 0 0 5px #6F4E37;
 }
 
-.btn {
-  background-color: #805d43c1;
-  color: white;
+.login-page .btn {
+  background-color: #b78d6dc1;
+  color: rgb(11, 11, 11);
   padding: 12px;
   width: 100%;
   border: none;
@@ -80,26 +538,112 @@ body {
   transition: background 0.3s;
 }
 
-.btn:hover {
-  background-color: #8f5637;
+.login-page .btn:hover {
+  background-color: #784326;
 }
 
-.registro {
+.login-page .registro {
   margin-top: 15px;
   font-size: 0.9rem;
 }
 
-.registro a {
+.login-page .registro a {
   color: #fdfcfb;
   text-decoration: none;
   font-weight: 600;
 }
 
-.registro a:hover {
+.login-page .registro a:hover {
   text-decoration: underline;
 }
-.imagen{
-    margin-bottom: 10px;
-    border-radius: 10px;
-    margin: 10px;
+.registro{
+  color: #e2dede;
+}
+/* ------------------ DASHBOARD KAFFA ------------------ */
+.dashboard-page {
+    display: flex;
+    background: #f4eee2;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #1c1c1c;
+    min-height: 100vh;
+    padding: 25px;
+    position: fixed;
+    top: 0; left: 0;
+}
+
+.sb-logo {
+    color: #d6c2a1;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.sidebar ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+    padding: 10px;
+    display: block;
+    border-radius: 8px;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li.active a {
+    background: #8f5637;
+}
+
+/* Contenido */
+.dashboard-content {
+    margin-left: 270px;
+    padding: 40px;
+    width: calc(100% - 270px);
+}
+
+.dashboard-content h1 {
+    color: #3a2e1b;
+}
+
+.intro {
+    margin-bottom: 25px;
+}
+
+.cards-dashboard {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dash-card {
+    background: #34620b94;
+    padding: 20px;
+    width: 200px;
+    height: 120px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.dash-card:hover {
+    transform: translateY(-5px);
+    background: #8f5637;
 }

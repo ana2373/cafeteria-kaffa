@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Cafetería Kaffa</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="dashboard-page">
+    <aside class="sidebar">
+      <div class="sb-logo">KAFFA ☕</div>
+      <ul>
+        <li class="active"><a href="#" data-section="inicio">Inicio</a></li>
+        <li><a href="#" data-section="ventas">Ventas</a></li>
+        <li><a href="#" data-section="inventario">Inventario</a></li>
+        <li><a href="#" data-section="clientes">Clientes</a></li>
+        <li><a href="#" data-section="reportes">Reportes</a></li>
+        <li><a href="#" data-section="config">Configuración</a></li>
+        <li><a href="#" id="logout">Cerrar sesión</a></li>
+      </ul>
+    </aside>
+
+    <section class="dashboard-content" id="main-content">
+      <h1>Bienvenido ☕</h1>
+      <p>Controla las ventas, inventario, clientes y reportes de tu cafetería.</p>
+
+      <div class="cards-dashboard">
+        <div class="dash-card" data-section="ventas">💵 Ventas del día</div>
+        <div class="dash-card" data-section="inventario">📦 Inventario</div>
+        <div class="dash-card" data-section="clientes">👥 Clientes</div>
+        <div class="dash-card" data-section="reportes">📊 Reportes</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
